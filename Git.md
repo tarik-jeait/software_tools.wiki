@@ -1,7 +1,7 @@
-# Prerequisities:
+## # Prerequisities:
 * install git tool
 
-# Create a new repository 
+## # Create a new repository 
 * create the new repository called **software_tools** in github via GUI (graphical user interface) : 
 * the url of the new repository will be : https://github.com/tarik-jeait/software_tools.git
 * open a terminal window (ex : cmd in windows)
